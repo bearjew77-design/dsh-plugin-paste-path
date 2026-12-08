@@ -1,0 +1,3 @@
+- insert:
+    - id: paste-path
+      name: dsh-plugin-paste-path
