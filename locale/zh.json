@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "粘贴为路径",
+    "description": "在输入框里 Ctrl+V 粘贴本地文件时，插入文件的绝对路径而不是上传为附件。",
+    "detail": "docs/DETAIL.md"
+  }
+}
