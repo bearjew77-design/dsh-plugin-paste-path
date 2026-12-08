@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Paste as path",
+    "description": "Pasting a local file into the composer inserts its absolute path instead of uploading it.",
+    "detail": "docs/DETAIL.md"
+  }
+}
